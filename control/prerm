@@ -1,3 +1,6 @@
 #!/system/bin/sh
 
 /opt/sbin/dinitctl disable avin-mods || true
+
+# the glasses service keeps the loaded copy until it is next started
+rm -f /opt/etc/preload.d/dji_gls_wm150/libavin_mods.so

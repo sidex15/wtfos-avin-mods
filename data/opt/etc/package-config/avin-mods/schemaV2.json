@@ -12,12 +12,13 @@
             ],
             "enumNames": [
                 "AUTOMATIC",
-                "PAL",
-                "NTSC",
+                "PAL (50Hz camera)",
+                "NTSC (60Hz camera)",
                 "ADVANCED"
             ],
             "default": "OFF",
-            "title": "Encoding"
+            "title": "Encoding",
+            "description": "Pick what your camera sends. PAL and NTSC also stop the goggles from restarting AV-in when the signal breaks up. Restart the goggles after changing this."
         },
         "disable-free-run": {
             "type": "boolean",

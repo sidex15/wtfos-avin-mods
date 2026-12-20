@@ -10,11 +10,11 @@
                 },
                 {
                     "key": "PAL",
-                    "value": "PAL"
+                    "value": "PAL (50Hz camera)"
                 },
                 {
                     "key": "NTSC",
-                    "value": "NTSC"
+                    "value": "NTSC (60Hz camera)"
                 },
                 {
                     "key": "ADVANCED",
